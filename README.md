@@ -2,24 +2,13 @@
 
 > **Read-only archive of released versions of ramon/verified.** Not for installation: use [Packagist](https://packagist.org/packages/ramon/verified) or the [upstream repository](https://github.com/ram0ng1/verified).
 
-**49** versions archived · Latest: [`v2.2.0`](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.2.0) · License: `MIT` · Flarum: `^2.0.0`
+**0** versions archived · Latest: [`v2.3.0`](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.3.0) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `2.0.0` | 2026-05-05 | `^2.0.0` | [Browse](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.0.0) |
-| `2.0.1` | 2026-05-05 | `^2.0.0` | [Browse](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.0.1) |
-| `2.0.10` | 2026-05-10 | `^2.0.0` | [Browse](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.0.10) |
-| `2.0.11` | 2026-05-11 | `^2.0.0` | [Browse](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.0.11) |
-| `2.0.13` | 2026-05-11 | `^2.0.0` | [Browse](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.0.13) |
-| `2.0.14` | 2026-05-13 | `^2.0.0` | [Browse](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.0.14) |
-| `2.0.15` | 2026-05-13 | `^2.0.0` | [Browse](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.0.15) |
-| `2.0.16` | 2026-05-13 | `^2.0.0` | [Browse](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.0.16) |
-| `2.0.17` | 2026-05-13 | `^2.0.0` | [Browse](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.0.17) |
-| `2.0.18` | 2026-05-14 | `^2.0.0` | [Browse](https://github.com/flarchive/ram0ng1-verified/tree/archive/v2.0.18) |
-
-[View all 49 versions](https://github.com/flarchive/ram0ng1-verified/tags)
+| — | — | — | — |
 
 Catalog entry: [packages/ram0ng1-verified.json](https://github.com/flarchive/archive-index/blob/main/packages/ram0ng1-verified.json)
 
